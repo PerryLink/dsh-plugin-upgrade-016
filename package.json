@@ -124,6 +124,7 @@
     "@deepseek-ai/schemastery": "^3.18.2"
   },
   "scripts": {
+    "coverage": "node --test --experimental-test-coverage \"test/*.test.mjs\"",
     "test": "node --test \"test/*.test.mjs\"",
     "scan": "node scripts/scan-0.1.6.mjs",
     "check:readmes": "node scripts/check-readme-sync.mjs",
